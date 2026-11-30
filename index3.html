@@ -6,7 +6,7 @@
   <title>iNioux</title>
   <style>
     body {
-      font-family: sans-serif;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       margin: 0;
       padding: 0 1em 2em;
       transition: background 0.3s, color 0.3s;
@@ -29,6 +29,12 @@
       color: #333;
     }
 
+    .top-nav a[aria-current="location"] {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.25em;
+    }
+
     /* Supergroupes */
     .supergroup-container {
       display: flex;
@@ -47,7 +53,7 @@
     }
 
     .supergroup h1 {
-      font-size: 1.4em;
+      font-size: 1.8em;
       margin-bottom: 0.5em;
     }
 
@@ -83,9 +89,14 @@
       text-align: center;
     }
 
-    .bookmark img {
+    .bookmark-logo {
       height: 48px;
       margin-right: 8px;
+    }
+
+    .bookmark-logo-background {
+      fill: #fff;
+      opacity: 0;
     }
 
     /* Mode clair */
@@ -122,8 +133,16 @@
         border-bottom: 1px solid #333;
       }
 
+      .top-nav a {
+        color: #f0f0f0;
+      }
+
       a {
         color: #bb86fc;
+      }
+
+      .bookmark-logo-background {
+        opacity: 1;
       }
     }
   </style>
@@ -2019,12 +2038,72 @@
 
     const nav = document.getElementById("nav");
     const supergroupsContainer = document.getElementById("supergroups");
+    const svgLogosByImage = {
+      "logos/allocine.png": "logos/allocine.svg",
+      "logos/free-large.png": "logos/free.svg",
+      "logos/gmail-large.png": "logos/gmail.svg",
+      "logos/google-calendar.png": "logos/google-calendar.svg",
+      "logos/google-contacts.png": "logos/google-contacts.svg",
+      "logos/google-drive.png": "logos/google-drive.svg",
+      "logos/gphotos.png": "logos/google-photos.svg",
+      "logos/keep.png": "logos/google-keep.svg",
+      "logos/live-calendar.png": "logos/microsoft-calendar.svg",
+      "logos/live-contacts.png": "logos/microsoft-contacts.svg",
+      "logos/onedrive-large.png": "logos/onedrive.svg",
+      "logos/outlook-large.png": "logos/outlook.svg",
+      "logos/sosh-large.png": "logos/sosh.svg"
+    };
+    const svgLogosByTitle = {
+      "Cafeyn": "https://cdn.cafeyn.co/Public/Cafeyn/images/logo/cafeyn_primary_horizontal.svg"
+    };
+
+    const createLogo = (source, title) => {
+      const svgNamespace = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(svgNamespace, "svg");
+      svg.classList.add("bookmark-logo");
+      svg.setAttribute("viewBox", "0 0 48 48");
+      svg.setAttribute("width", "48");
+      svg.setAttribute("height", "48");
+      svg.setAttribute("role", "img");
+      svg.setAttribute("aria-label", `Logo ${title}`);
+      svg.setAttribute("title", title);
+
+      const background = document.createElementNS(svgNamespace, "rect");
+      background.classList.add("bookmark-logo-background");
+      background.setAttribute("width", "100%");
+      background.setAttribute("height", "100%");
+      background.setAttribute("rx", "4");
+      svg.appendChild(background);
+
+      const image = document.createElementNS(svgNamespace, "image");
+      image.setAttribute("x", "0");
+      image.setAttribute("y", "0");
+      image.setAttribute("width", "100%");
+      image.setAttribute("height", "100%");
+      image.setAttribute("preserveAspectRatio", "xMidYMid meet");
+      image.setAttribute("href", source);
+      svg.appendChild(image);
+
+      const dimensions = new Image();
+      dimensions.addEventListener("load", () => {
+        if (dimensions.naturalWidth && dimensions.naturalHeight) {
+          const width = dimensions.naturalWidth;
+          const height = dimensions.naturalHeight;
+          svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+          svg.setAttribute("width", String(48 * width / height));
+        }
+      });
+      dimensions.src = source;
+
+      return svg;
+    };
 
     for (const [supergroupName, groups] of Object.entries(data)) {
       // Ajouter au menu de navigation
       const anchorLink = document.createElement("a");
       anchorLink.href = `#${supergroupName}`;
       anchorLink.textContent = supergroupName;
+      anchorLink.dataset.sectionId = supergroupName;
       nav.appendChild(anchorLink);
 
       // Créer bloc supergroupe
@@ -2044,16 +2123,18 @@
         links.forEach(link => {
           const div = document.createElement("div");
           div.className = "bookmark";
-          if('image' in link) {
-            div.innerHTML = `
-              <a href="${link.url}" target="_blank" alt="${link.title}"><img src="${link.image}" alt="logo ${link.title}" title="${link.title}" /></a>
-            `;
-          } else {
-            const domain = new URL(link.url).hostname;
-            div.innerHTML = `
-              <a href="${link.url}" target="_blank" alt="${link.title}"><img height="48" src="https://www.google.com/s2/favicons?sz=64&domain=${domain}" alt="favicon ${link.title}" title="${link.title}" /></a>
-            `;
-          }
+          const anchor = document.createElement("a");
+          anchor.href = link.url;
+          anchor.target = "_blank";
+          anchor.rel = "noopener noreferrer";
+
+          const domain = new URL(link.url).hostname;
+          const source = link.image
+            ? svgLogosByImage[link.image] || link.image
+            : svgLogosByTitle[link.title]
+              || `https://www.google.com/s2/favicons?sz=64&domain=${encodeURIComponent(domain)}`;
+          anchor.appendChild(createLogo(source, link.title));
+          div.appendChild(anchor);
           groupDiv.appendChild(div);
         });
 
@@ -2063,6 +2144,68 @@
       supergroupDiv.appendChild(groupContainer);
       supergroupsContainer.appendChild(supergroupDiv);
     }
+
+    const setActiveNavLink = sectionId => {
+      let activeLink = null;
+      nav.querySelectorAll("a").forEach(link => {
+        if (link.dataset.sectionId === sectionId) {
+          link.setAttribute("aria-current", "location");
+          activeLink = link;
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      });
+
+      if (activeLink && window.location.hash !== activeLink.hash) {
+        window.history.replaceState(null, "", activeLink.hash);
+      }
+    };
+
+    const updateActiveNavLink = () => {
+      const marker = nav.getBoundingClientRect().bottom + 24;
+      const sections = [...supergroupsContainer.children].map(section => ({
+        section,
+        rect: section.getBoundingClientRect()
+      }));
+      const visibleSections = sections.filter(({ rect }) => rect.top <= marker && rect.bottom > marker);
+      const currentSectionId = nav.querySelector('[aria-current="location"]')?.dataset.sectionId;
+      const activeSection = visibleSections.find(({ section }) => section.id === currentSectionId)
+        || visibleSections.reduce((closest, candidate) => {
+          if (!closest) return candidate;
+          const viewportCenter = window.innerWidth / 2;
+          const candidateDistance = Math.abs(candidate.rect.left + candidate.rect.width / 2 - viewportCenter);
+          const closestDistance = Math.abs(closest.rect.left + closest.rect.width / 2 - viewportCenter);
+          return candidateDistance < closestDistance ? candidate : closest;
+        }, null)
+        || sections.reduce((closest, candidate) => {
+          if (!closest) return candidate;
+          const candidateDistance = Math.max(candidate.rect.top - marker, marker - candidate.rect.bottom, 0);
+          const closestDistance = Math.max(closest.rect.top - marker, marker - closest.rect.bottom, 0);
+          return candidateDistance < closestDistance ? candidate : closest;
+        }, null);
+
+      if (activeSection) setActiveNavLink(activeSection.section.id);
+    };
+
+    let scrollUpdatePending = false;
+    const scheduleNavUpdate = () => {
+      if (scrollUpdatePending) return;
+      scrollUpdatePending = true;
+      window.requestAnimationFrame(() => {
+        scrollUpdatePending = false;
+        updateActiveNavLink();
+      });
+    };
+
+    window.addEventListener("scroll", scheduleNavUpdate, { passive: true });
+    window.addEventListener("resize", scheduleNavUpdate);
+    window.addEventListener("hashchange", () => {
+      const activeLink = [...nav.querySelectorAll("a")]
+        .find(link => link.hash === window.location.hash);
+      if (activeLink) setActiveNavLink(activeLink.dataset.sectionId);
+      scheduleNavUpdate();
+    });
+    scheduleNavUpdate();
 
     const updateNavHeight = () => {
       document.documentElement.style.setProperty("--nav-height", `${nav.offsetHeight}px`);
