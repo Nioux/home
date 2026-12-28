@@ -1,18 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 25.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="logo_x5F_contacts_x5F_192px_1_"
-	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 500 500"
-	 enable-background="new 0 0 500 500" xml:space="preserve">
-<g id="art_layer">
-	<circle id="bg_circle" fill="#1A73E8" cx="250" cy="250" r="250"/>
-	<path id="body_shadow" fill="#185ABC" d="M332.4,375H170.5c-19.6,0-36.9-11.8-36.9-31.2V358c0,19.4,17.3,34.1,36.9,34.1h161.9
-		c19.6,0,36.9-14.7,36.9-34.1v-14.2C369.3,363.2,352,375,332.4,375z"/>
-	<path id="head_shadow" fill="#185ABC" d="M250,227.3c-29.3-0.1-52.4-20.4-54-48.3v11.4c0,28.9,24.2,54,54,54s54-25.1,54-54V179
-		C301.7,207.1,279.3,227.4,250,227.3z"/>
-	<g id="subject">
-		<path id="body" fill="#FFFFFF" d="M250,261.4c-57,0-116.5,27.8-116.5,65.3v17c0,19.4,15.9,34.1,35.5,34.1h164.7
-			c19.6,0,35.5-14.7,35.5-34.1v-17C369.3,289.1,307,261.4,250,261.4z"/>
-		<circle id="head" fill="#FFFFFF" cx="250" cy="176.1" r="54"/>
-	</g>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><image href="data:image/png;base64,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" width="32" height="32" preserveAspectRatio="xMidYMid meet"/></svg>
