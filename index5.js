@@ -7,7 +7,13 @@
     const clearFilterButton = document.getElementById("clear-filter");
     const sectionSelect = document.getElementById("section-select");
     const supergroupsContainer = document.getElementById("supergroups");
-    const createLogo = (source, title) => {
+    const darkModeQuery = window.matchMedia("(prefers-color-scheme: dark)");
+    const updateLogoSources = new Set();
+    darkModeQuery.addEventListener("change", () => {
+      for (const updateSource of updateLogoSources) updateSource();
+    });
+
+    const createLogo = (source, title, darkSource = source) => {
       const svgNamespace = "http://www.w3.org/2000/svg";
       const svg = document.createElementNS(svgNamespace, "svg");
       svg.classList.add("bookmark-logo");
@@ -31,7 +37,6 @@
       image.setAttribute("width", "100%");
       image.setAttribute("height", "100%");
       image.setAttribute("preserveAspectRatio", "xMidYMid meet");
-      image.setAttribute("href", source);
       svg.appendChild(image);
 
       const dimensions = new Image();
@@ -43,23 +48,41 @@
           svg.setAttribute("width", String(48 * width / height));
         }
       });
-      dimensions.src = source;
+      let activeSource;
+      const updateSource = () => {
+        const nextSource = darkModeQuery.matches ? darkSource : source;
+        if (nextSource === activeSource) return;
+        activeSource = nextSource;
+        image.setAttribute("href", nextSource);
+        dimensions.src = nextSource;
+      };
+      updateLogoSources.add(updateSource);
+      updateSource();
 
       return svg;
     };
 
 
-    const appendResponsiveLogo = (anchor, variants, fallbackSource, title) => {
-      if (!variants || variants.square === variants.wide) {
-        const logo = createLogo(variants?.square || fallbackSource, title);
+    const appendResponsiveLogo = (anchor, variants, fallbackSource, title, darkFallbackSource, darkVariants) => {
+      if (!variants) {
+        const logo = createLogo(fallbackSource, title, darkFallbackSource);
         logo.classList.add("bookmark-logo-single");
         anchor.appendChild(logo);
         return;
       }
 
-      const squareLogo = createLogo(variants.square, title);
+      const squareDarkSource = darkVariants?.square || variants.square;
+      const wideDarkSource = darkVariants?.wide || variants.wide;
+      if (variants.square === variants.wide && squareDarkSource === wideDarkSource) {
+        const logo = createLogo(variants.square, title, squareDarkSource);
+        logo.classList.add("bookmark-logo-single");
+        anchor.appendChild(logo);
+        return;
+      }
+
+      const squareLogo = createLogo(variants.square, title, squareDarkSource);
       squareLogo.classList.add("bookmark-logo-square");
-      const wideLogo = createLogo(variants.wide, title);
+      const wideLogo = createLogo(variants.wide, title, wideDarkSource);
       wideLogo.classList.add("bookmark-logo-wide");
       anchor.append(squareLogo, wideLogo);
     };
@@ -120,7 +143,10 @@
           const variants = link.square || link.wide
             ? { square: link.square || link.wide, wide: link.wide || link.square }
             : null;
-          appendResponsiveLogo(anchor, variants, fallbackSource, link.title);
+          const darkVariants = link.squareDark || link.wideDark
+            ? { square: link.squareDark || variants?.square, wide: link.wideDark || variants?.wide }
+            : null;
+          appendResponsiveLogo(anchor, variants, fallbackSource, link.title, link.svgimageDark || fallbackSource, darkVariants);
           bookmarkItem.appendChild(anchor);
           bookmarkList.appendChild(bookmarkItem);
         });
