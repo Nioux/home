@@ -105,7 +105,7 @@ window.bookmarkData = {
       },
       {
         "title": "Family Safety",
-        "url": "https://familysafety.microsoft.com/",
+        "url": "https://www.microsoft.com/fr-fr/microsoft-365/family-safety",
         "image": "logos/familysafety.png",
         "svgimageDark": "logos-dark/logos/familysafety-dark.svg"
       },
@@ -134,7 +134,7 @@ window.bookmarkData = {
       },
       {
         "title": "News",
-        "url": "https://news.google.fr/",
+        "url": "https://news.google.com/home",
         "image": "logos/google-news.png",
         "square": "logos2/google-news-1.svg",
         "wide": "logos2/google-news-1.svg",
@@ -143,7 +143,7 @@ window.bookmarkData = {
       },
       {
         "title": "Maps",
-        "url": "https://maps.google.fr/",
+        "url": "https://www.google.fr/maps",
         "image": "logos/google-maps.png",
         "square": "logos2/google-maps-1.svg",
         "wide": "logos2/google-maps-1.svg",
@@ -178,7 +178,7 @@ window.bookmarkData = {
       },
       {
         "title": "MSN",
-        "url": "https://www.msn.com/",
+        "url": "https://www.msn.com/fr-fr",
         "image": "logos/msn-large.png",
         "square": "logos2/msn-large-3.svg",
         "wide": "logos2/msn-large-3.svg"
@@ -302,7 +302,7 @@ window.bookmarkData = {
       },
       {
         "title": "Next Inpact",
-        "url": "https://www.nextinpact.com/",
+        "url": "https://next.ink/",
         "image": "logos/nextinpact-large.png",
         "svgimage": "logos/nextinpact-official.svg",
         "svgimageDark": "logos-dark/logos/nextinpact-official-dark.svg"
@@ -325,7 +325,7 @@ window.bookmarkData = {
       },
       {
         "title": "ZDNet",
-        "url": "https://www.zdnet.fr/telecharger/windows/",
+        "url": "https://www.zdnet.fr/informatique-4000000154q.htm/",
         "image": "logos/zdnet-large.png",
         "square": "logos2/zdnet-large-2.svg",
         "wide": "logos2/zdnet-large-2.svg",
@@ -334,7 +334,7 @@ window.bookmarkData = {
       },
       {
         "title": "Clubic",
-        "url": "https://www.clubic.com/download/",
+        "url": "https://www.clubic.com/telecharger/",
         "image": "logos/clubic-large.png",
         "svgimage": "logos/clubic-official.svg"
       },
@@ -349,7 +349,7 @@ window.bookmarkData = {
       },
       {
         "title": "Framasoft",
-        "url": "https://www.framasoft.net/",
+        "url": "https://framasoft.org/",
         "image": "logos/framasoft.png",
         "svgimage": "logos/framasoft-official.svg",
         "svgimageDark": "logos-dark/logos/framasoft-official-dark.svg"
@@ -358,7 +358,7 @@ window.bookmarkData = {
     "Recherche": [
       {
         "title": "Internet Archive",
-        "url": "https://archive.org/web/",
+        "url": "https://web.archive.org/",
         "image": "logos/internetarchive-large.png",
         "square": "logos2/internetarchive-large-1.svg",
         "wide": "logos2/internetarchive-large-1.svg",
@@ -415,7 +415,7 @@ window.bookmarkData = {
     "Host": [
       {
         "title": "Gandi",
-        "url": "https://www.gandi.net/",
+        "url": "https://www.gandi.net/en",
         "image": "logos/gandi-large.png",
         "square": "logos2/gandi-large-2.svg",
         "wide": "logos/gandi-official.svg",
@@ -424,7 +424,7 @@ window.bookmarkData = {
       },
       {
         "title": "OVH",
-        "url": "https://www.ovh.com/",
+        "url": "https://www.ovhcloud.com/fr/",
         "image": "logos/ovh-large.png",
         "square": "logos2/ovh-large-1.svg",
         "wide": "logos/ovhcloud-official.svg",
@@ -433,7 +433,7 @@ window.bookmarkData = {
       },
       {
         "title": "OwnCloud",
-        "url": "https://owncloud.org/",
+        "url": "https://owncloud.com/",
         "image": "logos/owncloud-large.png",
         "square": "logos2/owncloud-large-1.svg",
         "wide": "logos/owncloud-official.svg",
@@ -450,7 +450,7 @@ window.bookmarkData = {
       },
       {
         "title": "Weboob",
-        "url": "https://weboob.org/",
+        "url": "https://woob.tech/",
         "image": "logos/weboob-large.png",
         "svgimage": "logos/woob-official.svg",
         "svgimageDark": "logos-dark/logos/woob-official-dark.svg"
@@ -479,7 +479,7 @@ window.bookmarkData = {
     "Encyclopédies": [
       {
         "title": "Wikipedia",
-        "url": "https://fr.wikipedia.org/",
+        "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal",
         "image": "logos/wikipedia-large.png",
         "square": "logos2/wikipedia-large-2.svg",
         "wide": "logos/wikipedia-wordmark-fr.svg",
@@ -487,13 +487,13 @@ window.bookmarkData = {
       },
       {
         "title": "Vikidia",
-        "url": "https://fr.vikidia.org/",
+        "url": "https://fr.vikidia.org/wiki/Vikidia:Accueil",
         "image": "logos/vikidia-large.png",
         "svgimageDark": "logos-dark/logos/vikidia-large-dark.svg"
       },
       {
         "title": "Europeana",
-        "url": "https://europeana.eu/portal/",
+        "url": "https://www.europeana.eu/en",
         "image": "logos/europeana-large.png",
         "svgimage": "logos/europeana-official.svg",
         "svgimageDark": "logos-dark/logos/europeana-official-dark.svg"
@@ -543,7 +543,7 @@ window.bookmarkData = {
     "Opérateurs": [
       {
         "title": "Orange",
-        "url": "https://www.orange.fr/",
+        "url": "https://www.orange.fr/portail",
         "image": "logos/orange-large.png",
         "square": "logos2/orange-large-3.svg",
         "wide": "logos2/orange-large-3.svg",
@@ -559,7 +559,7 @@ window.bookmarkData = {
       },
       {
         "title": "Numericable",
-        "url": "http://www.numericable.fr/",
+        "url": "https://www.sfr.fr/offres-numericable.html",
         "image": "logos/numericable-large.png",
         "svgimageDark": "logos-dark/logos/numericable-large-dark.svg"
       },
@@ -589,7 +589,7 @@ window.bookmarkData = {
     "PC": [
       {
         "title": "Dell",
-        "url": "http://www.dell.fr/",
+        "url": "https://www.dell.com/fr-fr",
         "image": "logos/dell-large.png",
         "square": "logos2/dell-large-2.svg",
         "wide": "logos2/dell-large-2.svg",
@@ -620,7 +620,7 @@ window.bookmarkData = {
       },
       {
         "title": "HP",
-        "url": "http://www8.hp.com/fr/fr/home.html",
+        "url": "https://www.hp.com/fr-fr/home.html",
         "image": "logos/hp.png",
         "square": "logos2/hp-6.svg",
         "wide": "logos2/hp-3.svg",
@@ -650,7 +650,7 @@ window.bookmarkData = {
     "Microsoft": [
       {
         "title": "Microsoft",
-        "url": "http://www.microsoft.com/",
+        "url": "https://www.microsoft.com/fr-fr",
         "image": "logos/microsoft-large.png",
         "square": "logos2/microsoft-large-5.svg",
         "wide": "logos2/microsoft-large-6.svg",
@@ -659,7 +659,7 @@ window.bookmarkData = {
       },
       {
         "title": "MSDN",
-        "url": "http://msdn.microsoft.com/",
+        "url": "https://learn.microsoft.com/en-us/",
         "image": "logos/msdn-large.png",
         "square": "logos2/msdn-large-2.svg",
         "wide": "logos2/msdn-large-2.svg",
@@ -668,13 +668,13 @@ window.bookmarkData = {
       },
       {
         "title": "Visual Studio",
-        "url": "https://www.visualstudio.com/",
+        "url": "https://visualstudio.microsoft.com/",
         "image": "logos/visualstudio-large.png",
         "svgimageDark": "logos-dark/logos/visualstudio-large-dark.svg"
       },
       {
         "title": "Microsoft Account",
-        "url": "https://commerce.microsoft.com/",
+        "url": "https://account.microsoft.com/account",
         "image": "logos/microsoft.png",
         "square": "logos2/microsoft-5.svg",
         "wide": "logos2/microsoft-6.svg",
@@ -697,7 +697,7 @@ window.bookmarkData = {
     "Windows": [
       {
         "title": "Windows Store",
-        "url": "https://www.microsoft.com/fr-fr/store/apps",
+        "url": "https://apps.microsoft.com/",
         "image": "logos/winstore.png",
         "square": "logos2/winstore-1.svg",
         "wide": "logos2/winstore-1.svg",
@@ -706,7 +706,7 @@ window.bookmarkData = {
       },
       {
         "title": "Dev Center",
-        "url": "https://dev.windows.com/fr-fr/overview",
+        "url": "https://developer.microsoft.com/en-us/windows",
         "image": "logos/windows.png",
         "square": "logos2/windows-2.svg",
         "wide": "logos2/windows-2.svg",
@@ -723,7 +723,7 @@ window.bookmarkData = {
     "Android": [
       {
         "title": "Google Play",
-        "url": "https://play.google.com/store",
+        "url": "https://play.google.com/store/games",
         "image": "logos/googleplay-large.png",
         "square": "logos2/googleplay-large-4.svg",
         "wide": "logos2/googleplay-large-3.svg",
@@ -749,7 +749,7 @@ window.bookmarkData = {
     "Recherche": [
       {
         "title": "Google Code Search",
-        "url": "http://code.google.com/hosting/",
+        "url": "https://code.google.com/archive",
         "image": "logos/googlecode-large.png",
         "svgimageDark": "logos-dark/logos/googlecode-large-dark.svg"
       },
@@ -794,6 +794,7 @@ window.bookmarkData = {
         "title": "AlloCiné",
         "url": "http://www.allocine.fr/",
         "image": "logos/allocine-large.png",
+        "svgimage": "logos2/official-allocine.svg",
         "svgimageDark": "logos-dark/logos/allocine-large-dark.svg"
       },
       {
@@ -812,7 +813,7 @@ window.bookmarkData = {
       },
       {
         "title": "Méliès",
-        "url": "http://www.allocine.fr/seance/salle_gen_csalle=P0200.html",
+        "url": "https://larose.fr/cinema-le-melies",
         "image": "logos/allocine.png",
         "svgimage": "logos/allocine.svg",
         "svgimageDark": "logos-dark/logos/allocine-dark.svg"
@@ -860,7 +861,7 @@ window.bookmarkData = {
       },
       {
         "title": "Méliès",
-        "url": "http://www.lemelies.fr/",
+        "url": "https://larose.fr/cinema-le-melies",
         "image": "logos/lemelies-large.png",
         "svgimageDark": "logos-dark/logos/lemelies-large-dark.svg"
       },
@@ -886,7 +887,7 @@ window.bookmarkData = {
     "Télévision": [
       {
         "title": "TéléObs",
-        "url": "http://programme-tv.nouvelobs.com/programme-numericable/",
+        "url": "https://programme-tv.nouvelobs.com/programme-sfr/",
         "image": "logos/teleobs-large.png",
         "svgimageDark": "logos-dark/logos/teleobs-large-dark.svg"
       },
@@ -919,7 +920,7 @@ window.bookmarkData = {
       },
       {
         "title": "France TV",
-        "url": "http://www.francetv.fr/",
+        "url": "https://www.france.tv/",
         "image": "logos/francetv-large.png",
         "svgimageDark": "logos-dark/logos/francetv-large-dark.svg"
       }
@@ -927,7 +928,7 @@ window.bookmarkData = {
     "Musique": [
       {
         "title": "Deezer",
-        "url": "http://www.deezer.com/",
+        "url": "https://www.deezer.com/fr/",
         "image": "logos/deezer-large.png",
         "square": "logos2/deezer-large-1.svg",
         "wide": "logos2/deezer-large-3.svg",
@@ -948,7 +949,7 @@ window.bookmarkData = {
       },
       {
         "title": "Fun Radio",
-        "url": "http://radio.funradio.fr/",
+        "url": "https://www.funradio.fr/",
         "image": "logos/funradio-large.png",
         "square": "logos2/funradio-large-3.svg",
         "wide": "logos2/funradio-large-3.svg",
@@ -971,6 +972,7 @@ window.bookmarkData = {
         "title": "Les Enfoirés",
         "url": "http://www.enfoires.fr/",
         "image": "logos/lesenfoires-large.png",
+        "svgimage": "logos2/official-enfoires.svg",
         "svgimageDark": "logos-dark/logos/lesenfoires-large-dark.svg"
       }
     ],
@@ -994,7 +996,7 @@ window.bookmarkData = {
         "title": "TV Database",
         "url": "http://thetvdb.com/",
         "image": "logos/thetvdb-large.png",
-        "svgimageDark": "logos-dark/logos/thetvdb-large-dark.svg"
+        "svgimageDark": "logos2/official-thetvdb.svg"
       },
       {
         "title": "Movie Database",
@@ -1009,7 +1011,7 @@ window.bookmarkData = {
     "BD": [
       {
         "title": "L'actu en patates",
-        "url": "http://vidberg.blog.lemonde.fr/",
+        "url": "https://www.lemonde.fr/idees/",
         "image": "logos/lactuenpatates-large.png",
         "svgimageDark": "logos-dark/logos/lactuenpatates-large-dark.svg"
       },
@@ -1023,6 +1025,7 @@ window.bookmarkData = {
         "title": "BD Gest'",
         "url": "http://www.bdgest.com/",
         "image": "logos/bdgest-large.png",
+        "svgimage": "logos2/official-bdgest.svg",
         "svgimageDark": "logos-dark/logos/bdgest-large-dark.svg"
       },
       {
@@ -1067,7 +1070,7 @@ window.bookmarkData = {
       },
       {
         "title": "Xbox",
-        "url": "http://www.xbox.com/",
+        "url": "https://www.xbox.com/fr-FR/",
         "image": "logos/xbox-large.png",
         "square": "logos2/xbox-large-2.svg",
         "wide": "logos2/xbox-large-4.svg",
@@ -1083,7 +1086,7 @@ window.bookmarkData = {
     "Plateformes": [
       {
         "title": "GOG",
-        "url": "http://www.gog.com/",
+        "url": "https://www.gog.com/fr/",
         "image": "logos/gog.png"
       },
       {
@@ -1118,7 +1121,7 @@ window.bookmarkData = {
     "WoW": [
       {
         "title": "World of Warcraft",
-        "url": "http://www.wow-europe.com/fr/",
+        "url": "https://worldofwarcraft.blizzard.com/fr-fr/",
         "image": "logos/wow-large.png",
         "svgimageDark": "logos-dark/logos/wow-large-dark.svg"
       },
@@ -1138,7 +1141,7 @@ window.bookmarkData = {
     "Jeux": [
       {
         "title": "Le Seigneur des Anneaux Online",
-        "url": "http://www.lotro.com/fr",
+        "url": "https://www.lotro.com/home",
         "image": "logos/lotro-large.png",
         "svgimageDark": "logos-dark/logos/lotro-large-dark.svg"
       },
@@ -1150,13 +1153,13 @@ window.bookmarkData = {
       },
       {
         "title": "Dofus",
-        "url": "http://www.dofus.com/fr",
+        "url": "https://www.dofus.com/fr",
         "image": "logos/dofus-large.png",
         "svgimageDark": "logos-dark/logos/dofus-large-dark.svg"
       },
       {
         "title": "Minecraft",
-        "url": "https://minecraft.net/",
+        "url": "https://www.minecraft.net/en-us",
         "image": "logos/minecraft-large.png",
         "square": "logos2/minecraft-large-2.svg",
         "wide": "logos2/minecraft-large-1.svg",
@@ -1189,7 +1192,7 @@ window.bookmarkData = {
         "title": "Arkhane Asylum",
         "url": "https://www.arkhane-asylum.fr/",
         "image": "logos/arkhane.png",
-        "svgimageDark": "logos-dark/logos/arkhane-dark.svg"
+        "svgimageDark": "logos2/official-arkhane-white.svg"
       },
       {
         "title": "XII Singes",
@@ -1211,7 +1214,7 @@ window.bookmarkData = {
       },
       {
         "title": "Raise Dead",
-        "url": "https://raise-dead.com/",
+        "url": "https://bookingame.fr/",
         "image": "logos/raisedead.png",
         "svgimageDark": "logos-dark/logos/raisedead-dark.svg"
       },
@@ -1240,7 +1243,7 @@ window.bookmarkData = {
       },
       {
         "title": "AKA Games",
-        "url": "https://www.aka-games.fr/",
+        "url": "https://www.aka-games.fr/aka_site/",
         "image": "logos/aka.png",
         "svgimageDark": "logos-dark/logos/aka-dark.svg"
       },
@@ -1260,9 +1263,9 @@ window.bookmarkData = {
     "Edit. EN": [
       {
         "title": "D&D",
-        "url": "http://dnd.wizards.com/",
+        "url": "https://www.dungeonsanddragons.com/",
         "image": "logos/dnd.png",
-        "svgimageDark": "logos-dark/logos/dnd-dark.svg"
+        "svgimageDark": "logos2/official-dnd-wide.svg"
       },
       {
         "title": "Cubicle 7",
@@ -1325,7 +1328,7 @@ window.bookmarkData = {
       },
       {
         "title": "Riotminds",
-        "url": "https://riotminds.se/",
+        "url": "https://www.talesdomain.com/",
         "image": "logos/riotminds.png",
         "svgimageDark": "logos-dark/logos/riotminds-dark.svg"
       },
@@ -1338,6 +1341,7 @@ window.bookmarkData = {
         "title": "Acheron Books",
         "url": "https://www.acheron.it/",
         "image": "logos/acheron.png",
+        "svgimage": "logos2/official-acheron.svg",
         "svgimageDark": "logos-dark/logos/acheron-dark.svg"
       },
       {
@@ -1382,6 +1386,7 @@ window.bookmarkData = {
         "title": "Game On TableTop",
         "url": "https://www.gameontabletop.com/",
         "image": "logos/gott.png",
+        "svgimage": "logos2/official-game-on-tabletop.svg",
         "svgimageDark": "logos-dark/logos/gott-dark.svg"
       },
       {
@@ -1442,12 +1447,14 @@ window.bookmarkData = {
         "title": "Bazar du Bizarre",
         "url": "http://www.bazardubizarre.com/",
         "image": "logos/bazar.png",
+        "svgimage": "logos2/official-bazar-du-bizarre.svg",
         "svgimageDark": "logos-dark/logos/bazar-dark.svg"
       },
       {
         "title": "Hobby Max",
         "url": "https://www.hobby-max.fr/",
         "image": "logos/hobbymax.png",
+        "svgimage": "logos2/official-hobby-max.svg",
         "svgimageDark": "logos-dark/logos/hobbymax-dark.svg"
       },
       {
@@ -1476,7 +1483,7 @@ window.bookmarkData = {
       },
       {
         "title": "Parkage",
-        "url": "https://www.parkage.com/"
+        "url": "https://www.parkage.com/fr"
       }
     ]
   },
@@ -1508,6 +1515,7 @@ window.bookmarkData = {
         "title": "Myludo",
         "url": "https://www.myludo.fr/",
         "image": "logos/myludo.png",
+        "svgimage": "logos2/official-myludo.svg",
         "svgimageDark": "logos-dark/logos/myludo-dark.svg"
       }
     ],
@@ -1516,11 +1524,12 @@ window.bookmarkData = {
         "title": "5e DRS",
         "url": "https://5e-drs.fr/",
         "image": "logos/heros.png",
+        "svgimage": "logos2/official-5e-drs.svg",
         "svgimageDark": "logos-dark/logos/heros-dark.svg"
       },
       {
         "title": "Chroniques Oubliées",
-        "url": "https://co-drs.org/",
+        "url": "https://www.co-drs.org/fr",
         "image": "logos/co.png",
         "svgimageDark": "logos-dark/logos/co-dark.svg"
       },
@@ -1584,7 +1593,7 @@ window.bookmarkData = {
       },
       {
         "title": "Playmobil",
-        "url": "http://www.playmobil.fr/",
+        "url": "https://www.playmobil.com/fr-fr/",
         "image": "logos/playmobil-large.png",
         "square": "logos2/playmobil-large-1.svg",
         "wide": "logos2/playmobil-large-1.svg",
@@ -1593,14 +1602,14 @@ window.bookmarkData = {
       },
       {
         "title": "Brio",
-        "url": "http://www.brio.fr/",
+        "url": "https://www.ravensburger.fr/fr-FR/brio",
         "image": "logos/brio-large.png",
         "square": "logos2/brio-large-4.svg",
         "wide": "logos2/brio-large-4.svg"
       },
       {
         "title": "Meccano",
-        "url": "http://www.meccano.fr/",
+        "url": "https://www.meccano.com/fr/",
         "image": "logos/meccano-large.png",
         "square": "logos2/meccano-large-1.svg",
         "wide": "logos2/meccano-large-1.svg"
@@ -1635,13 +1644,13 @@ window.bookmarkData = {
     "Puzzles": [
       {
         "title": "Nathan",
-        "url": "http://www.nathan-puzzle.fr/",
+        "url": "https://www.ravensburger.fr/fr-FR/produits/puzzle-nathan",
         "image": "logos/nathan-large.png",
         "svgimageDark": "logos-dark/logos/nathan-large-dark.svg"
       },
       {
         "title": "Ravensburger",
-        "url": "http://www.ravensburger.com/fr/puzzles/index.html",
+        "url": "https://www.ravensburger.com/start/index.html",
         "image": "logos/ravensburgerpuzzle-large.png",
         "svgimageDark": "logos-dark/logos/ravensburgerpuzzle-large-dark.svg"
       },
@@ -1649,6 +1658,7 @@ window.bookmarkData = {
         "title": "Trefl",
         "url": "http://www.trefl.com/",
         "image": "logos/trefl-large.png",
+        "svgimage": "logos2/official-trefl.svg",
         "svgimageDark": "logos-dark/logos/trefl-large-dark.svg"
       },
       {
@@ -1659,8 +1669,9 @@ window.bookmarkData = {
       },
       {
         "title": "Planet Puzzles",
-        "url": "http://www.planet-puzzles.com/",
+        "url": "https://www.puzzle.fr/",
         "image": "logos/planetpuzzles-large.png",
+        "svgimage": "logos2/official-planet-puzzles.svg",
         "svgimageDark": "logos-dark/logos/planetpuzzles-large-dark.svg"
       }
     ]
@@ -1669,8 +1680,9 @@ window.bookmarkData = {
     "Informatique": [
       {
         "title": "Pixmania",
-        "url": "http://www.pixmania.fr/",
+        "url": "https://www.pixmania.com/fr/fr/",
         "image": "logos/pixmania-large.png",
+        "svgimage": "logos2/official-pixmania.svg",
         "svgimageDark": "logos-dark/logos/pixmania-large-dark.svg"
       },
       {
@@ -1681,15 +1693,15 @@ window.bookmarkData = {
       },
       {
         "title": "Cewe",
-        "url": "http://www.livrephoto-cewe.fr/",
+        "url": "https://www.cewe.fr/",
         "image": "logos/cewe-large.png",
         "svgimageDark": "logos-dark/logos/cewe-large-dark.svg"
       },
       {
         "title": "LDLC",
-        "url": "http://www.ldlc.fr/",
+        "url": "https://www.ldlc.com/",
         "image": "logos/ldlc-large.png",
-        "svgimageDark": "logos-dark/logos/ldlc-large-dark.svg"
+        "svgimageDark": "logos2/official-ldlc.svg"
       },
       {
         "title": "GrosBill",
@@ -1740,8 +1752,9 @@ window.bookmarkData = {
       },
       {
         "title": "Rue du Commerce",
-        "url": "http://www.rueducommerce.com/",
+        "url": "https://www.rueducommerce.fr/",
         "image": "logos/rdc.png",
+        "svgimage": "logos2/official-rue-du-commerce.svg",
         "svgimageDark": "logos-dark/logos/rdc-dark.svg"
       },
       {
@@ -1775,9 +1788,9 @@ window.bookmarkData = {
       },
       {
         "title": "Vente Privée",
-        "url": "http://www.vente-privee.com/",
+        "url": "https://www.veepee.fr/gr/home/default",
         "image": "logos/venteprivee-large.png",
-        "svgimageDark": "logos-dark/logos/venteprivee-large-dark.svg"
+        "svgimageDark": "logos2/official-veepee-white.svg"
       }
     ],
     "Supermarchés": [
@@ -1804,8 +1817,9 @@ window.bookmarkData = {
       },
       {
         "title": "Auchan Direct",
-        "url": "http://www.auchandirect.fr/",
+        "url": "https://www.auchan.fr/",
         "image": "logos/auchandirect-large.png",
+        "svgimage": "logos2/official-auchan.svg",
         "svgimageDark": "logos-dark/logos/auchandirect-large-dark.svg"
       },
       {
@@ -1935,7 +1949,7 @@ window.bookmarkData = {
       },
       {
         "title": "Meubles Atlas",
-        "url": "http://www.meublesatlas.com/",
+        "url": "https://www.meublesatlas.fr/",
         "image": "logos/atlas-large.png",
         "svgimageDark": "logos-dark/logos/atlas-large-dark.svg"
       }
@@ -2005,7 +2019,7 @@ window.bookmarkData = {
       },
       {
         "title": "Hygena",
-        "url": "http://www.hygena.fr/",
+        "url": "https://www.hygena.com/",
         "image": "logos/hygena-large.png",
         "svgimageDark": "logos-dark/logos/hygena-large-dark.svg"
       },
@@ -2038,7 +2052,7 @@ window.bookmarkData = {
     "Voyages": [
       {
         "title": "Disneyland Paris",
-        "url": "http://www.disneylandparis.fr/",
+        "url": "https://www.disneylandparis.com/fr-fr/",
         "image": "logos/disneylandparis-large.png",
         "square": "logos2/disneylandparis-large-3.svg",
         "wide": "logos2/disneylandparis-large-3.svg",
@@ -2071,7 +2085,7 @@ window.bookmarkData = {
       },
       {
         "title": "Last Minute",
-        "url": "http://www.lastminute.fr/",
+        "url": "https://www.fr.lastminute.com/",
         "image": "logos/lastminute-large.png",
         "svgimageDark": "logos-dark/logos/lastminute-large-dark.svg"
       },
@@ -2085,7 +2099,7 @@ window.bookmarkData = {
     "Transport": [
       {
         "title": "Google Maps",
-        "url": "http://maps.google.fr/",
+        "url": "https://www.google.fr/maps",
         "image": "logos/google-maps.png",
         "square": "logos2/google-maps-1.svg",
         "wide": "logos2/google-maps-1.svg",
@@ -2122,7 +2136,7 @@ window.bookmarkData = {
     "Météo": [
       {
         "title": "Météo France",
-        "url": "http://www.meteo.fr/",
+        "url": "https://meteofrance.com/",
         "image": "logos/meteofrance-large.png",
         "square": "logos2/meteofrance-large-1.svg",
         "wide": "logos2/meteofrance-large-1.svg",
@@ -2149,7 +2163,7 @@ window.bookmarkData = {
       },
       {
         "title": "Météo 24",
-        "url": "http://www.meteo24.fr/",
+        "url": "https://www.weatherpro.com/",
         "image": "logos/meteo24-large.png",
         "svgimageDark": "logos-dark/logos/meteo24-large-dark.svg"
       }
@@ -2191,9 +2205,9 @@ window.bookmarkData = {
       },
       {
         "title": "Grand Lille TV",
-        "url": "http://www.grandlille.tv/",
+        "url": "https://www.bfmtv.com/grand-lille/",
         "image": "logos/grandlilletv-large.png",
-        "svgimageDark": "logos-dark/logos/grandlilletv-large-dark.svg"
+        "svgimageDark": "logos2/official-bfm-grand-lille.svg"
       }
     ],
     "Spectacles": [
@@ -2216,7 +2230,7 @@ window.bookmarkData = {
     "Ecoles": [
       {
         "title": "Espace Famille (Cantine)",
-        "url": "https://lille.espace-famille.net/",
+        "url": "https://www.espace-famille.net/",
         "image": "logos/espacefamille-large.png",
         "svgimageDark": "logos-dark/logos/espacefamille-large-dark.svg"
       },
@@ -2234,7 +2248,7 @@ window.bookmarkData = {
       },
       {
         "title": "Turbo-Self",
-        "url": "https://espacenumerique.turbo-self.com/"
+        "url": "https://espacenumerique.turbo-self.com/Connexion.aspx"
       },
       {
         "title": "ENT",
@@ -2254,7 +2268,7 @@ window.bookmarkData = {
       },
       {
         "title": "Encombrants",
-        "url": "http://www.encombrantssurrendez-vous.com/"
+        "url": "https://www.lillemetropole.fr/encombrantssurrendez-vous"
       }
     ]
   },
@@ -2265,15 +2279,6 @@ window.bookmarkData = {
         "url": "http://nioux.lescigales.org/shaarli/",
         "image": "logos/shaarli-large.png",
         "svgimageDark": "logos-dark/logos/shaarli-large-dark.svg"
-      },
-      {
-        "title": "Collections",
-        "url": "https://onedrive.live.com/redir?resid=CB5D1A7FDAD638BF!136619&authkey=!AE70rT3tUyv_Zdg&ithint=file%2cxlsx",
-        "image": "logos/excel.png",
-        "square": "logos2/excel-5.svg",
-        "wide": "logos2/excel-5.svg",
-        "squareDark": "logos-dark/logos2/excel-5-dark.svg",
-        "wideDark": "logos-dark/logos2/excel-5-dark.svg"
       },
       {
         "title": "AppSpot",
@@ -2329,13 +2334,13 @@ window.bookmarkData = {
       },
       {
         "title": "Impôts",
-        "url": "http://www.impots.gouv.fr/",
+        "url": "https://www.impots.gouv.fr/accueil",
         "image": "logos/impotsgouvfr-large.png",
         "svgimageDark": "logos-dark/logos/impotsgouvfr-large-dark.svg"
       },
       {
         "title": "Pôle Emploi",
-        "url": "http://www.pole-emploi.fr/",
+        "url": "https://www.francetravail.fr/accueil/",
         "image": "logos/poleemploi-large.png",
         "svgimageDark": "logos-dark/logos/poleemploi-large-dark.svg"
       }
@@ -2343,7 +2348,7 @@ window.bookmarkData = {
     "Santé": [
       {
         "title": "Assurance Maladie",
-        "url": "https://assure.ameli.fr/",
+        "url": "https://assure.ameli.fr/PortailAS/appmanager/PortailAS/assure",
         "image": "logos/ameli-large.png",
         "square": "logos2/ameli-large-1.svg",
         "wide": "logos2/ameli-large-1.svg",
@@ -2395,7 +2400,7 @@ window.bookmarkData = {
       },
       {
         "title": "ESALIA",
-        "url": "https://www.esalia.com/"
+        "url": "https://epargne-entreprise.societegenerale.com/fr/salarie/"
       },
       {
         "title": "MAAF",
@@ -2412,7 +2417,7 @@ window.bookmarkData = {
       },
       {
         "title": "PayPal",
-        "url": "https://www.paypal.com/",
+        "url": "https://www.paypal.com/fr/home",
         "image": "logos/paypal.png",
         "square": "logos2/paypal-3.svg",
         "wide": "logos2/paypal-2.svg",
@@ -2438,7 +2443,7 @@ window.bookmarkData = {
     "Factures": [
       {
         "title": "EDF Bleu Ciel",
-        "url": "https://particulier.edf.fr/",
+        "url": "https://particulier.edf.fr/fr/accueil.html",
         "image": "logos/edf-large.png",
         "square": "logos2/edf-large-2.svg",
         "wide": "logos2/edf-large-2.svg",
@@ -2456,7 +2461,7 @@ window.bookmarkData = {
       },
       {
         "title": "Engie Home Services",
-        "url": "https://espaceclient.engie-homeservices.fr/",
+        "url": "https://espaceclient.savelys.fr/login",
         "image": "logos/engiehs.png",
         "svgimageDark": "logos-dark/logos/engiehs-dark.svg"
       },
@@ -2464,7 +2469,7 @@ window.bookmarkData = {
         "title": "Iléo",
         "url": "https://www.mel-ileo.fr/",
         "image": "logos/ileo.png",
-        "svgimageDark": "logos-dark/logos/ileo-dark.svg"
+        "svgimageDark": "logos2/official-ileo-light.svg"
       },
       {
         "title": "FDJeux",
@@ -2476,7 +2481,7 @@ window.bookmarkData = {
     "Télécom": [
       {
         "title": "Orange",
-        "url": "http://www.orange.fr/",
+        "url": "https://www.orange.fr/portail",
         "image": "logos/orange-large.png",
         "square": "logos2/orange-large-3.svg",
         "wide": "logos2/orange-large-3.svg",
@@ -2485,13 +2490,13 @@ window.bookmarkData = {
       },
       {
         "title": "Numericable",
-        "url": "http://www.numericable.fr/",
+        "url": "https://www.sfr.fr/offres-numericable.html",
         "image": "logos/numericable-large.png",
         "svgimageDark": "logos-dark/logos/numericable-large-dark.svg"
       },
       {
         "title": "Colissimo",
-        "url": "http://www.coliposte.com/",
+        "url": "https://www.laposte.fr/colissimo",
         "image": "logos/colissimo-large.png",
         "square": "logos2/colissimo-large-1.svg",
         "wide": "logos2/colissimo-large-1.svg",
@@ -2517,7 +2522,7 @@ window.bookmarkData = {
       },
       {
         "title": "Sécuribox",
-        "url": "http://www.securibox.fr/",
+        "url": "https://www.securibox.eu/",
         "image": "logos/securibox-large.png",
         "svgimageDark": "logos-dark/logos/securibox-large-dark.svg"
       },
@@ -2527,7 +2532,7 @@ window.bookmarkData = {
       },
       {
         "title": "Weboob",
-        "url": "http://weboob.org/",
+        "url": "https://woob.tech/",
         "image": "logos/weboob.png",
         "svgimage": "logos/woob-official.svg",
         "svgimageDark": "logos-dark/logos/woob-official-dark.svg"

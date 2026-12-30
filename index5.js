@@ -8,10 +8,29 @@
     const sectionSelect = document.getElementById("section-select");
     const supergroupsContainer = document.getElementById("supergroups");
     const darkModeQuery = window.matchMedia("(prefers-color-scheme: dark)");
+    const themeToggleButton = document.getElementById("theme-toggle");
+    const themePreferenceKey = "bookmark-theme";
     const updateLogoSources = new Set();
-    darkModeQuery.addEventListener("change", () => {
+    const savedTheme = localStorage.getItem(themePreferenceKey);
+    let themeOverride = savedTheme === "dark" ? true : savedTheme === "light" ? false : null;
+    const isDarkMode = () => themeOverride ?? darkModeQuery.matches;
+    const updateTheme = () => {
+      const isDark = isDarkMode();
+      document.documentElement.dataset.theme = isDark ? "dark" : "light";
+      themeToggleButton.setAttribute("aria-pressed", String(isDark));
+      themeToggleButton.title = isDark ? "Passer au mode clair" : "Passer au mode sombre";
       for (const updateSource of updateLogoSources) updateSource();
+    };
+    themeToggleButton.addEventListener("click", () => {
+      const nextTheme = !isDarkMode();
+      localStorage.setItem(themePreferenceKey, nextTheme ? "dark" : "light");
+      themeOverride = nextTheme;
+      updateTheme();
     });
+    darkModeQuery.addEventListener("change", () => {
+      if (themeOverride === null) updateTheme();
+    });
+    updateTheme();
 
     const createLogo = (source, title, darkSource = source) => {
       const svgNamespace = "http://www.w3.org/2000/svg";
@@ -50,7 +69,7 @@
       });
       let activeSource;
       const updateSource = () => {
-        const nextSource = darkModeQuery.matches ? darkSource : source;
+        const nextSource = isDarkMode() ? darkSource : source;
         if (nextSource === activeSource) return;
         activeSource = nextSource;
         image.setAttribute("href", nextSource);
@@ -281,3 +300,45 @@
     };
     updateNavHeight();
     window.addEventListener("resize", updateNavHeight);
+
+    const getLocalBookmarkAssets = () => {
+      const assets = new Set();
+      const addAsset = source => {
+        if (!source) return;
+        const url = new URL(source, document.baseURI);
+        if (url.origin === location.origin) assets.add(url.href);
+      };
+
+      for (const groups of Object.values(data)) {
+        for (const links of Object.values(groups)) {
+          for (const link of links) {
+            const fallbackSource = link.svgimage
+              || (link.image ? link.image.replace(/\.png$/i, ".svg") : null);
+            for (const source of [
+              fallbackSource,
+              link.svgimageDark || fallbackSource,
+              link.square,
+              link.wide,
+              link.squareDark || link.square,
+              link.wideDark || link.wide
+            ]) {
+              addAsset(source);
+            }
+          }
+        }
+      }
+
+      return [...assets];
+    };
+
+    if ("serviceWorker" in navigator && location.protocol !== "file:") {
+      navigator.serviceWorker.register("./index5-sw.js")
+        .then(() => navigator.serviceWorker.ready)
+        .then(registration => {
+          registration.active.postMessage({
+            type: "CACHE_BOOKMARK_ASSETS",
+            urls: getLocalBookmarkAssets()
+          });
+        })
+        .catch(error => console.error("Service worker setup failed.", error));
+    }
