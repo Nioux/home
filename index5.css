@@ -1,0 +1,277 @@
+    body {
+      background-color: #ffffff;
+      color: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0 1em 2em;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .top-bar {
+      position: sticky;
+      top: 0;
+      background-color: #fff;
+      padding: 0.5em 1em;
+      border-bottom: 1px solid #ccc;
+      z-index: 10;
+    }
+
+    .top-nav {
+      padding: 0;
+    }
+
+    .top-nav a {
+      margin-right: 1em;
+      text-decoration: none;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .top-nav a[aria-current="location"] {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.25em;
+    }
+
+    .filter-row {
+      display: grid;
+      justify-items: start;
+      gap: 0.25em;
+      margin-top: 0.5em;
+    }
+
+    .filter-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+      width: min(100%, 32em);
+    }
+
+    .filter-controls input {
+      box-sizing: border-box;
+      flex: 1;
+      min-width: 0;
+      padding: 0.45em 0.65em;
+      border: 1px solid #999;
+      border-radius: 6px;
+      font: inherit;
+      background: #fff;
+      color: #222;
+    }
+
+    .filter-controls button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.5em;
+      height: 2.5em;
+      padding: 0.45em 0.8em;
+      border: 1px solid #999;
+      border-radius: 6px;
+      font: inherit;
+      background: #f0f0f0;
+      color: #222;
+      cursor: pointer;
+    }
+
+    .filter-controls button svg {
+      width: 1.2em;
+      height: 1.2em;
+      fill: currentColor;
+    }
+
+    .section-select {
+      display: none;
+      padding: 0.45em 0.55em;
+      border: 1px solid #999;
+      border-radius: 6px;
+      font: inherit;
+      background: #fff;
+      color: #222;
+    }
+
+    @media (max-width: 960px) {
+      .top-nav {
+        display: none;
+      }
+
+      .filter-row {
+        display: flex;
+        align-items: center;
+        margin-top: 0;
+      }
+
+      .filter-row > label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .filter-controls {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .section-select {
+        display: block;
+        flex: 0 1 7em;
+        min-width: 6em;
+        max-width: 30%;
+      }
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .supergroup-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2em;
+      justify-content: center;
+      margin-top: 2em;
+      text-align: center;
+    }
+
+    .supergroup {
+      text-align: center;
+      scroll-margin-top: calc(var(--nav-height, 3rem) + 1rem);
+    }
+
+    .supergroup h1 {
+      font-size: 1.8em;
+      margin-bottom: 0.5em;
+    }
+
+    .group-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1em;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .group {
+      background: #f0f0f0;
+      border-radius: 8px;
+      padding: 1em;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .group h2 {
+      margin-top: 0;
+      font-size: 1.1em;
+    }
+
+    .bookmark-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .bookmark {
+      display: flex;
+      align-items: center;
+      margin: 0.5em 0;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .bookmark-logo {
+      height: 48px;
+      margin-right: 8px;
+    }
+
+    .bookmark-logo-square,
+    .bookmark-logo-single {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+
+    .bookmark-logo-wide {
+      display: none;
+      width: auto;
+      height: auto;
+      max-width: 150px;
+      max-height: 48px;
+      object-fit: contain;
+    }
+
+    @media (min-width: 961px) {
+      .bookmark-logo-square {
+        display: none;
+      }
+
+      .bookmark-logo-wide {
+        display: inline-block;
+      }
+
+      .bookmark-logo-single {
+        width: auto;
+        max-width: 150px;
+      }
+    }
+
+    .bookmark-logo-background {
+      fill: transparent;
+      opacity: 0;
+    }
+
+    a {
+      color: #333;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #121212;
+        color: #f0f0f0;
+      }
+
+      .group {
+        background-color: #7a7a7a;
+      }
+
+      .top-bar {
+        background-color: #1a1a1a;
+        border-bottom: 1px solid #333;
+      }
+
+      .top-nav a {
+        color: #f0f0f0;
+      }
+
+      .filter-controls input {
+        background: #2a2a2a;
+        border-color: #666;
+        color: #f0f0f0;
+      }
+
+      .filter-controls button {
+        background: #333;
+        border-color: #666;
+        color: #f0f0f0;
+      }
+
+      .section-select {
+        background: #2a2a2a;
+        border-color: #666;
+        color: #f0f0f0;
+      }
+
+      .filter-controls input::placeholder {
+        color: #aaa;
+      }
+
+      a {
+        color: #bb86fc;
+      }
+
+    }
